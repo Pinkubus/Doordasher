@@ -1,0 +1,9 @@
+-App that opens GUI that takes an address as input (and saves it for future use in a dropdown menu, setting the last one used as the default selection between sessions)
+-Specify the miles radius for search, save between sessions
+-Integrate a hard coded list or database of all doordash affiliated restaurants, preferably one that updates
+-reference this to load up all restaurants within the radius of the address initially specified
+-Bring up a window of one of the restaurants in the area, with a yes, no, and list button
+-Whenever yes is pressed, save to a list
+-Whenever no is pressed, remove it from the RNG generation possibilities
+-link yes and no to left and right arrow keys
+-when list is pressed, list all restaurants the user said 'yes' to

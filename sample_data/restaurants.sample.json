@@ -1,0 +1,184 @@
+{
+  "restaurants": [
+    {
+      "id": "chipotle-main-st",
+      "name": "Chipotle Mexican Grill",
+      "address": "100 Main Street, San Francisco, CA 94102",
+      "latitude": 37.7849,
+      "longitude": -122.4094,
+      "platform_tags": ["doordash", "ubereats", "grubhub"],
+      "url": "https://www.doordash.com/store/chipotle-mexican-grill-san-francisco-123"
+    },
+    {
+      "id": "panda-express-market",
+      "name": "Panda Express",
+      "address": "200 Market Street, San Francisco, CA 94102",
+      "latitude": 37.7897,
+      "longitude": -122.4000,
+      "platform_tags": ["doordash", "ubereats"],
+      "url": "https://www.doordash.com/store/panda-express-san-francisco-456"
+    },
+    {
+      "id": "mcdonalds-mission",
+      "name": "McDonald's",
+      "address": "500 Mission Street, San Francisco, CA 94105",
+      "latitude": 37.7883,
+      "longitude": -122.3981,
+      "platform_tags": ["doordash", "ubereats", "grubhub"],
+      "url": "https://www.doordash.com/store/mcdonalds-san-francisco-789"
+    },
+    {
+      "id": "sweetgreen-financial",
+      "name": "Sweetgreen",
+      "address": "300 California Street, San Francisco, CA 94104",
+      "latitude": 37.7932,
+      "longitude": -122.4006,
+      "platform_tags": ["doordash"],
+      "url": "https://www.doordash.com/store/sweetgreen-san-francisco-101"
+    },
+    {
+      "id": "shake-shack-embarcadero",
+      "name": "Shake Shack",
+      "address": "1 Ferry Building, San Francisco, CA 94111",
+      "latitude": 37.7956,
+      "longitude": -122.3935,
+      "platform_tags": ["doordash", "ubereats"],
+      "url": "https://www.doordash.com/store/shake-shack-san-francisco-202"
+    },
+    {
+      "id": "thai-basil-soma",
+      "name": "Thai Basil Restaurant",
+      "address": "400 Folsom Street, San Francisco, CA 94105",
+      "latitude": 37.7879,
+      "longitude": -122.3937,
+      "platform_tags": ["doordash", "grubhub"],
+      "url": null
+    },
+    {
+      "id": "golden-dragon-chinatown",
+      "name": "Golden Dragon Chinese Restaurant",
+      "address": "816 Washington Street, San Francisco, CA 94108",
+      "latitude": 37.7953,
+      "longitude": -122.4066,
+      "platform_tags": ["doordash"],
+      "url": "https://www.doordash.com/store/golden-dragon-san-francisco-303"
+    },
+    {
+      "id": "pizza-hut-van-ness",
+      "name": "Pizza Hut",
+      "address": "1200 Van Ness Avenue, San Francisco, CA 94109",
+      "latitude": 37.7867,
+      "longitude": -122.4218,
+      "platform_tags": ["doordash", "ubereats"],
+      "url": "https://www.doordash.com/store/pizza-hut-san-francisco-404"
+    },
+    {
+      "id": "subway-powell",
+      "name": "Subway",
+      "address": "50 Powell Street, San Francisco, CA 94102",
+      "latitude": 37.7858,
+      "longitude": -122.4080,
+      "platform_tags": ["doordash"],
+      "url": null
+    },
+    {
+      "id": "burma-superstar-clement",
+      "name": "Burma Superstar",
+      "address": "309 Clement Street, San Francisco, CA 94118",
+      "latitude": 37.7831,
+      "longitude": -122.4631,
+      "platform_tags": ["doordash", "caviar"],
+      "url": "https://www.doordash.com/store/burma-superstar-san-francisco-505"
+    },
+    {
+      "id": "tacos-el-gordo-mission",
+      "name": "Tacos El Gordo",
+      "address": "2850 24th Street, San Francisco, CA 94110",
+      "latitude": 37.7527,
+      "longitude": -122.4098,
+      "platform_tags": ["doordash"],
+      "url": "https://www.doordash.com/store/tacos-el-gordo-san-francisco-606"
+    },
+    {
+      "id": "ikes-sandwiches-fillmore",
+      "name": "Ike's Love & Sandwiches",
+      "address": "3489 16th Street, San Francisco, CA 94114",
+      "latitude": 37.7649,
+      "longitude": -122.4310,
+      "platform_tags": ["doordash", "ubereats"],
+      "url": "https://www.doordash.com/store/ikes-sandwiches-san-francisco-707"
+    },
+    {
+      "id": "indian-oven-lower-haight",
+      "name": "Indian Oven",
+      "address": "233 Fillmore Street, San Francisco, CA 94117",
+      "latitude": 37.7722,
+      "longitude": -122.4303,
+      "platform_tags": ["doordash", "grubhub"],
+      "url": null
+    },
+    {
+      "id": "korean-bbq-plus-geary",
+      "name": "Korean BBQ Plus",
+      "address": "5505 Geary Boulevard, San Francisco, CA 94121",
+      "latitude": 37.7803,
+      "longitude": -122.4775,
+      "platform_tags": ["doordash"],
+      "url": "https://www.doordash.com/store/korean-bbq-plus-san-francisco-808"
+    },
+    {
+      "id": "sushi-zone-japantown",
+      "name": "Sushi Zone",
+      "address": "1815 Post Street, San Francisco, CA 94115",
+      "latitude": 37.7854,
+      "longitude": -122.4332,
+      "platform_tags": ["doordash", "ubereats"],
+      "url": "https://www.doordash.com/store/sushi-zone-san-francisco-909"
+    },
+    {
+      "id": "popeyes-downtown",
+      "name": "Popeyes Louisiana Kitchen",
+      "address": "660 Market Street, San Francisco, CA 94104",
+      "latitude": 37.7870,
+      "longitude": -122.4033,
+      "platform_tags": ["doordash", "ubereats"],
+      "url": "https://www.doordash.com/store/popeyes-san-francisco-111"
+    },
+    {
+      "id": "olive-garden-stonestown",
+      "name": "Olive Garden",
+      "address": "3251 20th Avenue, San Francisco, CA 94132",
+      "latitude": 37.7282,
+      "longitude": -122.4753,
+      "platform_tags": ["doordash"],
+      "url": "https://www.doordash.com/store/olive-garden-san-francisco-222"
+    },
+    {
+      "id": "philz-coffee-castro",
+      "name": "Philz Coffee",
+      "address": "4023 18th Street, San Francisco, CA 94114",
+      "latitude": 37.7608,
+      "longitude": -122.4349,
+      "platform_tags": ["doordash"],
+      "url": null
+    },
+    {
+      "id": "dumplings-legend-outer-sunset",
+      "name": "Dumpling Legend",
+      "address": "1500 Irving Street, San Francisco, CA 94122",
+      "latitude": 37.7637,
+      "longitude": -122.4703,
+      "platform_tags": ["doordash", "grubhub"],
+      "url": "https://www.doordash.com/store/dumpling-legend-san-francisco-333"
+    },
+    {
+      "id": "five-guys-marina",
+      "name": "Five Guys",
+      "address": "2200 Chestnut Street, San Francisco, CA 94123",
+      "latitude": 37.8006,
+      "longitude": -122.4384,
+      "platform_tags": ["doordash", "ubereats"],
+      "url": "https://www.doordash.com/store/five-guys-san-francisco-444"
+    }
+  ]
+}
